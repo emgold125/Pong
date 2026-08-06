@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, #1b1b2f 0%, #0a0a12 100%);
+  font-family: 'Courier New', Courier, monospace;
+  color: #f5f5f5;
+}
+
+.game-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+h1 {
+  letter-spacing: 0.6em;
+  margin: 0;
+  font-size: 2rem;
+  text-shadow: 0 0 10px #fff, 0 0 20px #7df9ff;
+}
+
+.scoreboard {
+  font-size: 2.5rem;
+  font-weight: bold;
+  letter-spacing: 0.4em;
+}
+
+.divider {
+  margin: 0 0.3em;
+  opacity: 0.6;
+}
+
+canvas {
+  background: #05050a;
+  border: 2px solid #7df9ff;
+  box-shadow: 0 0 20px rgba(125, 249, 255, 0.5);
+  max-width: 90vw;
+  height: auto;
+}
+
+.instructions {
+  opacity: 0.8;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+kbd {
+  background: #222;
+  border: 1px solid #555;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-family: inherit;
+}
+
+#restartBtn {
+  background: transparent;
+  border: 2px solid #7df9ff;
+  color: #7df9ff;
+  padding: 8px 20px;
+  font-family: inherit;
+  font-size: 1rem;
+  letter-spacing: 0.15em;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+#restartBtn:hover {
+  background: #7df9ff;
+  color: #05050a;
+}
